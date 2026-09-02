@@ -468,6 +468,8 @@ em {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
+  pointer-events: none;
+  user-select: none;
 }
 .product-info {
   padding: 18px 17px 21px;

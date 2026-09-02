@@ -14,6 +14,8 @@ Pages:
 - Our Story
 - Contact
 
-Contact page intentionally contains text placeholders only. No forms are included.
+Contact: companypashvitrading@gmail.com | 9382572435
+Address: 3/15 T/1, Top Floor, Nakul Gali Plot No. 15, Vishwas Nagar, Near Nala, Shahdara, Delhi, 110032
+No forms are included.
 
 Open `index.html` locally or deploy the folder to Vercel/Netlify.
